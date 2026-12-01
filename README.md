@@ -1,4 +1,4 @@
-# Zenith Desk — AI-Powered Support Ticket Management Platform
+# AI-Powered Support Ticket Management Platform
 
 A production-grade, full-stack enterprise support ticket management system featuring role-based workflows, automated NLP category prediction, live audit trails, and operational analytics.
 
